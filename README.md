@@ -5,6 +5,15 @@ In dieser Lernperiode habe ich mir vorgenommen, meine Zeit hauptsächlich für d
 
 ## Arbeitspakete 15.08.2025 
 
-- [ ] Auf persönlicher Webseite mithilfe von React etwas interaktives auf meiner Webseite einbauen.
-- [ ] Motivationsschreiben auf entsprechende Firmen umschreiben.
+- [x] Auf persönlicher Webseite mithilfe von React etwas interaktives auf meiner Webseite einbauen.
+- [x] Motivationsschreiben auf entsprechende Firmen umschreiben.
+
+
+Zuerst habe ich mein Motivationsschreiben von der generalisierten Version spezifisch auf ein Unternehmen bezogen. Anschliessend habe ich den ganzen Nachmittag versucht irgendwie React in meinem Projekt einzubinden aber es hatte egal wie einfach nicht funktioniert. Anschliessend habe ich von Grund auf versucht ein neues Projekt zu starten von Anfang an mit React aber es hatte noch immer Probleme zu starten.
+
+## Arbeitspakete für 22.08.2025
+
+- [ ] Weiterhin Motivationsschreiben umschreiben.
+- [ ] Ohne React ein spezielles Feature/Animation auf meiner Webseite implementieren.
+- [ ] Anmeldung für Freifach (Programmieren)
       
