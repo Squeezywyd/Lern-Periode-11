@@ -16,4 +16,14 @@ Zuerst habe ich mein Motivationsschreiben von der generalisierten Version spezif
 - [ ] Weiterhin Motivationsschreiben umschreiben.
 - [ ] Ohne React ein spezielles Feature/Animation auf meiner Webseite implementieren.
 - [ ] Anmeldung für Freifach (Programmieren)
+
+## Arbeitspakete für 19.09.2025
+
+- [x] Arbeit an LB M324
+- [x] Testprojekt-Website mit React-Einbindung (Interaktiver Hintergrund)
+- [x] Versuch, React auf eigener Webseite einbinden zu können.
+
+Reflexion:
+Zuerst habe ich an der LB aus dem Modul 324 gearbeitet. Anschliessend habe ich zuerst versucht, ein neues simples Projekt zu starten, in welchem ich mithilfe von React einen Interaktiven Hintergrund mit beweglichen Punkten und weiteren Effekten umgesetzt habe. Dafür habe ich mithilfe von youtube, cursor und chatgpt versucht dies richtig umzuseetzen. Anschliessend habe ich geschaut, effekte zu finden, welche ich auf meiner portfolio website einbinden kann um dort auch etwas solches umsetzen zu können.
+      
       
