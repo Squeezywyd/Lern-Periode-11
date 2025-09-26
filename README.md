@@ -25,5 +25,13 @@ Zuerst habe ich mein Motivationsschreiben von der generalisierten Version spezif
 
 Reflexion:
 Zuerst habe ich an der LB aus dem Modul 324 gearbeitet. Anschliessend habe ich zuerst versucht, ein neues simples Projekt zu starten, in welchem ich mithilfe von React einen Interaktiven Hintergrund mit beweglichen Punkten und weiteren Effekten umgesetzt habe. Dafür habe ich mithilfe von youtube, cursor und chatgpt versucht dies richtig umzuseetzen. Anschliessend habe ich geschaut, effekte zu finden, welche ich auf meiner portfolio website einbinden kann um dort auch etwas solches umsetzen zu können.
+
+## Arbeitspakete für 26.09.2025
+
+- [x] Einbindung Hintergrund-Effekt auf eigener Website(particles)
+- [x] Einbindung Ordner-Effekt auf eigener Website (Multiordner fuktion)
+- [ ] Einbindung active skill bar auf eigener Webseite (scrolling preview)
+
+Reflexion: Heute habe ich den ganzen Nachmittag verbracht, React Komponenten auf meiner eigenen Webseite einzubauen und dies hat grösstenteils gut funktioniert. Ich konnte die Moving-Particles im Hintergrund einfügen und den Ordner Effekt konnte ich auch in meiner Projekt Subpapge einbinden. An der Skill Bar welche durchläuft auf meiner Über mich subpage bin ich noch dran, da diese etwas aufwendiger wird aber das sollte vermutlich beim nöchsten ma auch klappen. 
       
       
